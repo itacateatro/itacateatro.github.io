@@ -115,53 +115,7 @@ body[data-page="luoghi"] .itaca-paint-places {
 .itaca-paint-card:hover,.itaca-paint-card:focus-visible{background:rgba(250,235,218,.72);border-color:#8b4a4b;transform:translateY(-3px)}
 .itaca-paint-card:focus-visible{outline:2px solid #8a454b;outline-offset:3px}
 
-/* La testata generale usa sempre il logo vero di ITACA, non quello del mockup. */
-@media (min-width:901px){
-  body[data-page="index"] .site-header,
-  body[data-page="luoghi"] .site-header{
-    height:98px;min-height:98px;
-    display:flex;align-items:center;justify-content:space-between;
-    padding:0 clamp(22px,3vw,55px);
-    background:transparent!important;
-  }
-  body[data-page="index"] .site-header .brand,
-  body[data-page="luoghi"] .site-header .brand{
-    position:relative;left:auto;top:auto;flex:0 0 auto;
-    width:clamp(228px,23vw,335px);height:86px;
-    overflow:hidden;
-    -webkit-mask-image:none;mask-image:none;
-  }
-  body[data-page="index"] .site-header .brand img,
-  body[data-page="luoghi"] .site-header .brand img{
-    position:absolute;left:0;top:50%;width:100%;height:auto;
-    transform:translateY(-50%);
-    mix-blend-mode:multiply;
-    -webkit-mask-image:linear-gradient(to right,#000 0%,#000 94%,transparent 100%);
-    mask-image:linear-gradient(to right,#000 0%,#000 94%,transparent 100%);
-  }
-  body[data-page="index"] .main-nav,
-  body[data-page="luoghi"] .main-nav{
-    display:flex;align-items:center;gap:clamp(12px,1.8vw,35px);margin:0;
-  }
-  body[data-page="index"] .main-link,
-  body[data-page="luoghi"] .main-link{
-    font-family:Georgia,"Baskerville",serif;
-    font-size:clamp(15px,1.22vw,19px);
-    font-weight:400;letter-spacing:0;text-transform:none;
-    padding:16px 0;
-    color:#33251f;
-  }
-  body[data-page="index"] .nav-group,
-  body[data-page="luoghi"] .nav-group{display:flex;align-items:center;}
-}
-@media(min-width:901px) and (max-width:1100px){
-  body[data-page="index"] .site-header .brand,
-  body[data-page="luoghi"] .site-header .brand{width:215px;}
-  body[data-page="index"] .main-nav,
-  body[data-page="luoghi"] .main-nav{gap:12px;}
-  body[data-page="index"] .main-link,
-  body[data-page="luoghi"] .main-link{font-size:14px;}
-}
+/* La testata del sito è condivisa da tutte le pagine e definita in styles.css. */
 /* Tablet e telefono in orizzontale: centro immagine e 3 schede per riga. */
 @media(max-width:900px){
   .itaca-paint-copy{margin:-8px auto 0;padding:0 5%;}
