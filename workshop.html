@@ -5,7 +5,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#bd0929" />
-  <meta name="description" content="La sezione dedicata ai workshop e ai laboratori teatrali di ITACA a Torino: incontri, sperimentazione e approfondimenti della pratica scenica." />
+  <meta name="description" content="Workshop, laboratori teatrali internazionali e progetti di teatro plurilingue di ITACA: Lingue in scena, Lille, Moncenisio, Spagna e teatro della memoria." />
   <meta property="og:locale" content="it_IT" />
   <meta property="og:title" content="Workshop e laboratori teatrali a Torino | ITACA Teatro" />
   <meta property="og:description" content="La sezione dedicata ai workshop e ai laboratori teatrali di ITACA a Torino: incontri, sperimentazione e approfondimenti della pratica scenica." />
@@ -13,29 +13,72 @@
   <link rel="canonical" href="https://itacateatro.github.io/workshop.html" />
   <meta property="og:url" content="https://itacateatro.github.io/workshop.html" />
   <meta property="og:type" content="website" />
-  <link rel="stylesheet" href="styles.css?v=testata-unica-20261203" />
+  <link rel="stylesheet" href="styles.css?v=workshop-europei-20261204" />
   <style>
-    body[data-page="workshop"] .itaca-spotlight-body h2{font:400 clamp(36px,4vw,55px)/1.08 var(--serif);color:#981331;letter-spacing:-.04em}
-    body[data-page="workshop"] .itaca-spotlight-body p{font:400 clamp(16px,1.3vw,19px)/1.57 var(--serif);color:#443530;margin:16px 0 0}
-    body[data-page="workshop"] .itaca-spotlight-body strong{color:#8f1b33;font-weight:600}
-    body[data-page="workshop"] .itaca-spotlight{align-items:stretch}
-    body[data-page="workshop"] .itaca-festival-archive{margin-top:clamp(50px,6vw,88px);padding-top:32px;border-top:1px solid #d6bd9a}
-    body[data-page="workshop"] .itaca-festival-archive h3{margin:11px 0 18px;font:400 clamp(32px,3.8vw,52px)/1.13 var(--serif);letter-spacing:-.035em;color:#9a1330}
-    body[data-page="workshop"] .itaca-festival-lead{font:400 clamp(16px,1.42vw,20px)/1.53 var(--serif);max-width:950px;color:#55433c;margin:0 0 29px}
-    body[data-page="workshop"] .itaca-festival-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px}
-    body[data-page="workshop"] .itaca-festival-list li{display:grid;grid-template-columns:65px minmax(0,1fr) auto;gap:12px;align-items:start;padding:17px 17px 18px;background:rgba(255,255,255,.55);border:1px solid #e4d7c6;border-left:3px solid #c39b69;min-width:0}
-    body[data-page="workshop"] .itaca-festival-year{font:600 13px/1.5 var(--sans);color:#a5753f;letter-spacing:.035em}
-    body[data-page="workshop"] .itaca-festival-title{display:block;font:400 clamp(18px,1.5vw,23px)/1.2 var(--serif);color:#7d1830}
-    body[data-page="workshop"] .itaca-festival-author{display:block;font:italic 400 14px/1.35 var(--serif);color:#66574f;margin-top:5px}
-    body[data-page="workshop"] .itaca-festival-source{font:600 10px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.05em;color:#97734b;white-space:nowrap;margin-top:4px;border-bottom:1px solid #cfbaa0}
-    body[data-page="workshop"] .itaca-festival-source:hover{color:#9a1330;border-bottom-color:#9a1330}
-    @media(max-width:850px){body[data-page="workshop"] .itaca-festival-list{grid-template-columns:1fr}}
-    @media(max-width:600px){body[data-page="workshop"] .itaca-festival-list li{grid-template-columns:48px minmax(0,1fr) auto;gap:8px;padding:13px 10px}
-      body[data-page="workshop"] .itaca-festival-author{font-size:13px}
-      body[data-page="workshop"] .itaca-festival-title{font-size:19px}
-      body[data-page="workshop"] .itaca-festival-archive{padding-top:22px}
-    }
-  </style>
+/* Workshop: un'unica tipologia di scheda con contenuto espandibile e storico. */
+body[data-page="workshop"] .itaca-workshops-intro{max-width:970px;margin:0 auto 39px;text-align:center}
+body[data-page="workshop"] .itaca-workshops-intro p{font:400 clamp(18px,1.65vw,23px)/1.52 var(--serif);color:#4d3733}
+body[data-page="workshop"] .itaca-workshops-list{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
+body[data-page="workshop"] .itaca-workshop-card{min-width:0;background:#fffcf8;border:1px solid #e2d3c4;box-shadow:0 10px 28px rgba(67,27,30,.065);overflow:hidden;align-self:start}
+body[data-page="workshop"] .itaca-workshop-toggle{display:grid;grid-template-columns:minmax(210px,29%) minmax(0,1fr);gap:0;cursor:pointer;list-style:none;align-items:stretch}
+body[data-page="workshop"] .itaca-workshop-toggle::-webkit-details-marker{display:none}
+body[data-page="workshop"] .itaca-workshop-toggle:focus-visible{outline:3px solid #bd8f53;outline-offset:-4px}
+body[data-page="workshop"] .itaca-workshop-art{position:relative;display:block;min-height:222px;overflow:hidden;background:linear-gradient(130deg,#580b22,#9d2c44 61%,#c88a5a);isolation:isolate}
+body[data-page="workshop"] .itaca-workshop-art img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;opacity:.25;mix-blend-mode:screen;filter:grayscale(.45)}
+body[data-page="workshop"] .itaca-workshop-art::after{content:"";position:absolute;inset:0;background:linear-gradient(132deg,rgba(49,4,23,.68),rgba(143,20,45,.1));z-index:0}
+body[data-page="workshop"] .itaca-workshop-serial{position:absolute;top:24px;left:25px;color:#edc792;font:700 12px/1 var(--sans);letter-spacing:.18em;z-index:1}
+body[data-page="workshop"] .itaca-workshop-place{position:absolute;left:24px;right:20px;bottom:20px;color:#fff4e8;font:400 clamp(32px,3.8vw,52px)/1 var(--serif);letter-spacing:-.04em;z-index:1;overflow-wrap:anywhere}
+body[data-page="workshop"] .itaca-art-2{background:linear-gradient(130deg,#26162c,#59405c 63%,#b77f6a)}
+body[data-page="workshop"] .itaca-art-3{background:linear-gradient(130deg,#4d1f24,#94523c 63%,#d1a069)}
+body[data-page="workshop"] .itaca-art-4{background:linear-gradient(130deg,#22293d,#58647c 65%,#c58b72)}
+body[data-page="workshop"] .itaca-art-5{background:linear-gradient(130deg,#4a1529,#9d4b52 65%,#b48681)}
+body[data-page="workshop"] .itaca-art-6{background:linear-gradient(130deg,#241923,#6b324c 63%,#aa7576)}
+body[data-page="workshop"] .itaca-workshop-heading{min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(22px,3vw,38px) clamp(22px,3vw,44px);color:#49352f}
+body[data-page="workshop"] .itaca-workshop-heading .eyebrow{font-size:11px;margin:0 0 11px;color:#956d45}
+body[data-page="workshop"] .itaca-workshop-name{display:block;color:#a01432;font:400 clamp(32px,3.4vw,47px)/1.08 var(--serif);letter-spacing:-.045em}
+body[data-page="workshop"] .itaca-workshop-meta{display:block;font:italic 400 clamp(14px,1.25vw,17px)/1.35 var(--serif);color:#877162;margin:11px 0 0}
+body[data-page="workshop"] .itaca-workshop-teaser{display:block;font:400 clamp(16px,1.35vw,19px)/1.45 var(--serif);color:#4d3d37;margin:15px 0 0}
+body[data-page="workshop"] .itaca-workshop-control{display:flex;align-items:center;gap:13px;border-top:1px solid #e6d9cd;margin-top:22px;padding-top:13px;font:700 11px/1.35 var(--sans);letter-spacing:.1em;color:#9e1d35;text-transform:uppercase}
+body[data-page="workshop"] .itaca-workshop-plus{display:inline-flex;align-items:center;justify-content:center;border:1px solid #cfa673;border-radius:50%;width:26px;height:26px;color:#ad793e;font-size:19px;font-weight:400;line-height:1}
+body[data-page="workshop"] details[open] .itaca-workshop-plus{transform:rotate(45deg)}
+body[data-page="workshop"] details[open] .itaca-workshop-control{color:#7b4935}
+body[data-page="workshop"] .itaca-workshop-expanded{border-top:1px solid #e2d1c0;padding:clamp(24px,4vw,45px) clamp(20px,5vw,70px) clamp(30px,4vw,52px)}
+body[data-page="workshop"] .itaca-workshop-prose{max-width:980px;margin:0 auto}
+body[data-page="workshop"] .itaca-workshop-prose p{font:400 clamp(16px,1.38vw,19px)/1.62 var(--serif);color:#463731;margin:0 0 16px}
+body[data-page="workshop"] .itaca-workshop-prose p:last-child{margin-bottom:0}
+body[data-page="workshop"] .itaca-workshop-history{margin-top:37px;padding-top:28px;border-top:1px solid #d6bd9a}
+body[data-page="workshop"] .itaca-workshop-history h2{font:400 clamp(27px,3vw,41px)/1.18 var(--serif);color:#981331;letter-spacing:-.033em}
+body[data-page="workshop"] .itaca-workshop-history-lead{font:400 clamp(15px,1.18vw,17px)/1.48 var(--serif);color:#6a5349;margin:11px 0 23px}
+body[data-page="workshop"] .itaca-workshop-history-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;padding:0;margin:0;align-items:start}
+body[data-page="workshop"] .itaca-workshop-history-list li{display:grid;grid-template-columns:52px minmax(0,1fr) auto;column-gap:13px;align-items:start;min-width:0;background:#fff;border:1px solid #ece1d4;border-left:3px solid #c99f6b;padding:15px 16px}
+body[data-page="workshop"] .itaca-workshop-year{font:700 12px/1.4 var(--sans);color:#a5753f}
+body[data-page="workshop"] .itaca-workshop-history-text{min-width:0}
+body[data-page="workshop"] .itaca-workshop-work{display:block;font:400 clamp(16px,1.5vw,20px)/1.26 var(--serif);color:#703145;overflow-wrap:anywhere}
+body[data-page="workshop"] .itaca-workshop-sub{display:block;margin-top:4px;font:italic 400 14px/1.42 var(--serif);color:#776c64}
+body[data-page="workshop"] .itaca-workshop-source{font:700 10px/1.4 var(--sans);text-transform:uppercase;letter-spacing:.05em;color:#a67a43;white-space:nowrap;margin-top:1px;border-bottom:1px solid #d4b897}
+body[data-page="workshop"] .itaca-workshop-references{display:flex;gap:12px 24px;flex-wrap:wrap;border-top:1px solid #e7dccf;padding-top:19px;margin-top:25px}
+body[data-page="workshop"] .itaca-workshop-references a{font:600 12px/1.5 var(--sans);color:#8e2d3f;border-bottom:1px solid #d6ad96}
+body[data-page="workshop"] .itaca-workshop-references a:hover,.itaca-workshop-source:hover{color:#b30c2c}
+body[data-page="workshop"] .itaca-workshops-list+.back-link{display:inline-block;margin-top:38px}
+@media(max-width:850px){
+body[data-page="workshop"] .itaca-workshop-history-list{grid-template-columns:1fr}
+body[data-page="workshop"] .itaca-workshop-toggle{grid-template-columns:35% minmax(0,1fr)}
+body[data-page="workshop"] .itaca-workshop-art{min-height:230px}
+}
+@media(max-width:600px){
+body[data-page="workshop"] .itaca-workshops-intro{margin-bottom:27px}
+body[data-page="workshop"] .itaca-workshop-toggle{grid-template-columns:1fr}
+body[data-page="workshop"] .itaca-workshop-art{height:115px;min-height:115px}
+body[data-page="workshop"] .itaca-workshop-place{font-size:37px;bottom:14px}
+body[data-page="workshop"] .itaca-workshop-heading{padding:21px 20px 23px}
+body[data-page="workshop"] .itaca-workshop-name{font-size:clamp(30px,8.4vw,38px)}
+body[data-page="workshop"] .itaca-workshop-teaser{font-size:17px}
+body[data-page="workshop"] .itaca-workshop-expanded{padding:22px 18px 30px}
+body[data-page="workshop"] .itaca-workshop-history-list li{grid-template-columns:43px minmax(0,1fr) auto;gap:9px;padding:12px 10px}
+body[data-page="workshop"] .itaca-workshop-work{font-size:17px}
+body[data-page="workshop"] .itaca-workshop-sub{font-size:13px}
+}
+</style>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
 <body data-page="workshop">
@@ -59,42 +102,170 @@
     <a class="main-link "  href="contatti.html">Contatti</a>
   </nav>
 </header>
-<main id="contenuto"><section class="page-heading"><div class="page-container"><p class="eyebrow">ITACA · La scuola di recitazione</p><h1>I workshop</h1></div></section><section class="page-content itaca-detail-page"><div class="page-container">
-  <article class="itaca-spotlight"><div class="itaca-spotlight-art"><img src="assets/workshop.webp" alt="" loading="lazy" /><span class="itaca-spotlight-overlay">ITACA <span>·</span> Europa</span></div><div class="itaca-spotlight-body"><span class="eyebrow">Festival teatrale plurilingue</span><h2>Lingue in scena</h2><span class="itaca-gold-line" aria-hidden="true"></span>
-    <p>Nato a Torino nel 2001, <strong>Lingue in scena</strong> è un incontro fra teatro, lingue e culture europee. Il festival riunisce giovani provenienti da Paesi diversi e li invita a confrontarsi con i grandi testi della drammaturgia: ciascun gruppo porta sulla scena la propria lettura dell’opera, nella propria lingua, condividendo tradizioni e sensibilità differenti.</p>
-    <p>Il cuore dell’esperienza è la creazione di uno <strong>spettacolo plurilingue collettivo</strong>, costruito durante laboratori intensivi con registi, coreografi e musicisti. La pluralità delle lingue diventa materia espressiva: non un ostacolo alla comprensione, ma un ritmo di voci e corpi che permette al teatro di superare le frontiere e dare forma a una comunità temporanea.</p>
-    <p>Con il lavoro artistico di Marco Alotto e la collaborazione di ITACA, il festival unisce formazione, sperimentazione e dialogo interculturale, offrendo ai partecipanti l’occasione di vivere il palcoscenico come luogo di scoperta, responsabilità e incontro.</p>
-  </div></article>
-  <section class="itaca-festival-archive" aria-labelledby="itaca-festival-archive-title">
-    <span class="eyebrow">Le edizioni del festival</span>
-    <h3 id="itaca-festival-archive-title">Gli spettacoli di Lingue in scena</h3>
-    <p class="itaca-festival-lead">Dalla letteratura italiana alla grande drammaturgia europea: i titoli degli allestimenti plurilingui collettivi documentati nelle diverse edizioni. Il festival comprende anche spettacoli realizzati dai singoli gruppi partecipanti, nelle rispettive lingue.</p>
-    <ol class="itaca-festival-list">
-      <li><span class="itaca-festival-year">2024</span><div><span class="itaca-festival-title">Romeo e Giulietta</span><span class="itaca-festival-author">di William Shakespeare</span></div><a class="itaca-festival-source" href="https://fctp.it/actor_item.php?id=4815" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Romeo e Giulietta (2024)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2023</span><div><span class="itaca-festival-title">Gli ultimi giorni dell’umanità</span><span class="itaca-festival-author">di Karl Kraus</span></div><a class="itaca-festival-source" href="https://www.cittagora.it/altre-notizie/un-teatro-tante-lingue.html" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Gli ultimi giorni dell’umanità (2023)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2022</span><div><span class="itaca-festival-title">Don Chisciotte / Play</span><span class="itaca-festival-author">di Miguel de Cervantes, adattamento di Juan Pablo Heras</span></div><a class="itaca-festival-source" href="https://www.alliancefrto.it/evenement/lingue-in-scena/" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Don Chisciotte / Play (2022)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2019</span><div><span class="itaca-festival-title">Woyzeck</span><span class="itaca-festival-author">di Georg Büchner</span></div><a class="itaca-festival-source" href="https://torino.repubblica.it/cronaca/2019/05/17/news/appuntamenti-226485896/" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Woyzeck (2019)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2018</span><div><span class="itaca-festival-title">Re Lear</span><span class="itaca-festival-author">di William Shakespeare</span></div><a class="itaca-festival-source" href="https://festivaldellelingue.iprase.tn.it/teatro" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Re Lear (2018)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2017</span><div><span class="itaca-festival-title">Odissea</span><span class="itaca-festival-author">di Omero</span></div><a class="itaca-festival-source" href="https://www.agitateatro.it/lingue-in-scena-17-edizione/" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Odissea (2017)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2016</span><div><span class="itaca-festival-title">Amleto (Hamlet)</span><span class="itaca-festival-author">di William Shakespeare</span></div><a class="itaca-festival-source" href="https://www.youtube.com/watch?v=0X37y4hyFgw" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Amleto (Hamlet) (2016)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2015</span><div><span class="itaca-festival-title">Marat/Sade</span><span class="itaca-festival-author">di Peter Weiss</span></div><a class="itaca-festival-source" href="https://www.cafebabel.com/it/article/leuropa-giovane-unita-nel-teatro-5ae00a20f723b35a145e5ec9/index.html" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Marat/Sade (2015)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2014</span><div><span class="itaca-festival-title">Peer Gynt</span><span class="itaca-festival-author">di Henrik Ibsen</span></div><a class="itaca-festival-source" href="https://dh-ibsenstage.hf.uio.no/pages/event/102374" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Peer Gynt (2014)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2013</span><div><span class="itaca-festival-title">Uccelli</span><span class="itaca-festival-author">di Aristofane</span></div><a class="itaca-festival-source" href="https://paperzz.com/doc/5295411/13a-edizione---torino--12" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Uccelli (2013)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2012</span><div><span class="itaca-festival-title">Madre Courage e i suoi figli</span><span class="itaca-festival-author">di Bertolt Brecht</span></div><a class="itaca-festival-source" href="https://www.youtube.com/watch?v=l-yJeFde4UU" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Madre Courage e i suoi figli (2012)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2011</span><div><span class="itaca-festival-title">Madre Courage e i suoi figli</span><span class="itaca-festival-author">di Bertolt Brecht</span></div><a class="itaca-festival-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Madre Courage e i suoi figli (2011)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2010</span><div><span class="itaca-festival-title">Ubu Re</span><span class="itaca-festival-author">di Alfred Jarry</span></div><a class="itaca-festival-source" href="https://www.marketpress.info/notiziario.php?g=20100430&amp;pag=50&amp;pagrub=125" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Ubu Re (2010)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2009</span><div><span class="itaca-festival-title">Faust</span><span class="itaca-festival-author">di Johann Wolfgang von Goethe</span></div><a class="itaca-festival-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Faust (2009)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2008</span><div><span class="itaca-festival-title">Don Giovanni</span><span class="itaca-festival-author">di Lorenzo Da Ponte</span></div><a class="itaca-festival-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Don Giovanni (2008)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2006</span><div><span class="itaca-festival-title">Le avventure di Pinocchio</span><span class="itaca-festival-author">di Carlo Collodi</span></div><a class="itaca-festival-source" href="https://www.teatro.it/notizie/teatro/torino-la-vi-edizione-di-lingue-scena" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Le avventure di Pinocchio (2006)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2005</span><div><span class="itaca-festival-title">La guerra</span><span class="itaca-festival-author">di Carlo Goldoni</span></div><a class="itaca-festival-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo La guerra (2005)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2004</span><div><span class="itaca-festival-title">Turandot</span><span class="itaca-festival-author">di Carlo Gozzi e Giacomo Puccini</span></div><a class="itaca-festival-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Turandot (2004)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2003</span><div><span class="itaca-festival-title">I giganti della montagna</span><span class="itaca-festival-author">di Luigi Pirandello</span></div><a class="itaca-festival-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo I giganti della montagna (2003)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2002</span><div><span class="itaca-festival-title">Le città invisibili</span><span class="itaca-festival-author">di Italo Calvino</span></div><a class="itaca-festival-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Il matto e la morte (2002)">Fonte <span aria-hidden="true">↗</span></a></li>
-      <li><span class="itaca-festival-year">2001</span><div><span class="itaca-festival-title">Il matto e la morte</span><span class="itaca-festival-author">di Dario Fo</span></div><a class="itaca-festival-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer" aria-label="Documentazione dello spettacolo Le città invisibili (2001)">Fonte <span aria-hidden="true">↗</span></a></li>
-    </ol>
-  </section>
-  <a class="back-link" href="scuola.html">← Torna alla sezione La scuola di recitazione</a>
-</div></section></main>
+<main id="contenuto">
+  <section class="page-heading"><div class="page-container"><p class="eyebrow">ITACA · La scuola di recitazione</p><h1>I workshop</h1></div></section>
+  <section class="page-content itaca-detail-page"><div class="page-container">
+    <div class="itaca-workshops-intro"><p>Progetti di formazione, laboratori interculturali e creazioni teatrali che hanno portato ITACA e Marco Alotto a lavorare con giovani e comunità in Europa. Seleziona un progetto per scoprirne la storia e le diverse edizioni.</p></div>
+    <div class="itaca-workshops-list">
+      <details class="itaca-workshop-card" id="lingue-in-scena" name="itaca-workshops">
+        <summary class="itaca-workshop-toggle">
+          <span class="itaca-workshop-art itaca-art-1"><img src="assets/workshop.webp" alt="" loading="lazy" /><span class="itaca-workshop-serial">01</span><span class="itaca-workshop-place">Europa</span></span>
+          <span class="itaca-workshop-heading"><span class="eyebrow">Festival europeo · Torino</span><span class="itaca-workshop-name">Lingue in scena</span><span class="itaca-workshop-meta">2001–2024 · teatro plurilingue</span><span class="itaca-workshop-teaser">Giovani di Paesi diversi si incontrano sul palcoscenico, fra le lingue della tradizione e quelle del presente.</span><span class="itaca-workshop-control">Scopri il progetto <span class="itaca-workshop-plus" aria-hidden="true">+</span></span></span>
+        </summary>
+        <div class="itaca-workshop-expanded">
+          <div class="itaca-workshop-prose"><p>Nato a Torino nel 2001, Lingue in scena è un festival europeo che pone al centro l’incontro fra i giovani e i grandi testi della drammaturgia. Gruppi provenienti da Paesi diversi lavorano su uno stesso tema o un’opera teatrale, mettendo in dialogo lingue, pratiche sceniche e modi differenti di interpretare i personaggi.</p>
+          <p>Uno dei momenti distintivi è lo spettacolo plurilingue collettivo, realizzato attraverso un percorso condiviso di prove e laboratori. La varietà delle lingue si trasforma in un elemento espressivo: voce, gesto, musica e movimento costruiscono un racconto capace di attraversare le frontiere.</p>
+          <p>Diretto artisticamente da Marco Alotto nelle edizioni documentate dal suo curriculum, il progetto unisce formazione attoriale e scambio interculturale. Accanto allo spettacolo comune, il festival ospita anche rappresentazioni dei singoli gruppi nelle rispettive lingue.</p></div>
+          <div class="itaca-workshop-history">
+            <h2>Spettacoli e creazioni delle edizioni documentate</h2>
+            <p class="itaca-workshop-history-lead">Allestimenti plurilingui e creazioni collegati alle edizioni del festival, ordinati dalla più recente. Il progetto del 2021 è un video collettivo.</p>
+            <ol class="itaca-workshop-history-list"><li><span class="itaca-workshop-year">2024</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Romeo e Giulietta</span><span class="itaca-workshop-sub">di William Shakespeare</span></div><a class="itaca-workshop-source" href="https://fctp.it/actor_item.php?id=4815" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2023</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Gli ultimi giorni dell’umanità</span><span class="itaca-workshop-sub">di Karl Kraus</span></div><a class="itaca-workshop-source" href="https://www.cittagora.it/altre-notizie/un-teatro-tante-lingue.html" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2022</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Don Chisciotte / Play</span><span class="itaca-workshop-sub">di Miguel de Cervantes, adattamento di Juan Pablo Heras</span></div><a class="itaca-workshop-source" href="https://www.alliancefrto.it/evenement/lingue-in-scena/" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2021</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">The globe in the tempest</span><span class="itaca-workshop-sub">video collettivo plurilingue con giovani di diversi Paesi</span></div><a class="itaca-workshop-source" href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2019</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Woyzeck</span><span class="itaca-workshop-sub">di Georg Büchner</span></div><a class="itaca-workshop-source" href="https://torino.repubblica.it/cronaca/2019/05/17/news/appuntamenti-226485896/" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2018</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Re Lear</span><span class="itaca-workshop-sub">di William Shakespeare</span></div><a class="itaca-workshop-source" href="https://festivaldellelingue.iprase.tn.it/teatro" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2017</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Odissea</span><span class="itaca-workshop-sub">di Omero</span></div><a class="itaca-workshop-source" href="https://www.agitateatro.it/lingue-in-scena-17-edizione/" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2016</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Amleto (Hamlet)</span><span class="itaca-workshop-sub">di William Shakespeare</span></div><a class="itaca-workshop-source" href="https://www.youtube.com/watch?v=0X37y4hyFgw" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2015</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Marat/Sade</span><span class="itaca-workshop-sub">di Peter Weiss</span></div><a class="itaca-workshop-source" href="https://www.cafebabel.com/it/article/leuropa-giovane-unita-nel-teatro-5ae00a20f723b35a145e5ec9/index.html" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2014</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Peer Gynt</span><span class="itaca-workshop-sub">di Henrik Ibsen</span></div><a class="itaca-workshop-source" href="https://dh-ibsenstage.hf.uio.no/pages/event/102374" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2013</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Uccelli</span><span class="itaca-workshop-sub">di Aristofane</span></div><a class="itaca-workshop-source" href="https://paperzz.com/doc/5295411/13a-edizione---torino--12" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2012</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Madre Courage e i suoi figli</span><span class="itaca-workshop-sub">di Bertolt Brecht</span></div><a class="itaca-workshop-source" href="https://www.youtube.com/watch?v=l-yJeFde4UU" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2011</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Madre Courage e i suoi figli</span><span class="itaca-workshop-sub">di Bertolt Brecht</span></div><a class="itaca-workshop-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2010</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Ubu Re</span><span class="itaca-workshop-sub">di Alfred Jarry</span></div><a class="itaca-workshop-source" href="https://www.marketpress.info/notiziario.php?g=20100430&amp;pag=50&amp;pagrub=125" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2009</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Faust</span><span class="itaca-workshop-sub">di Johann Wolfgang von Goethe</span></div><a class="itaca-workshop-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2008</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Don Giovanni</span><span class="itaca-workshop-sub">di Lorenzo Da Ponte</span></div><a class="itaca-workshop-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2007</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Pinocchio</span><span class="itaca-workshop-sub">da Carlo Collodi · edizione riportata nel curriculum</span></div><a class="itaca-workshop-source" href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2006</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Le avventure di Pinocchio</span><span class="itaca-workshop-sub">di Carlo Collodi</span></div><a class="itaca-workshop-source" href="https://www.teatro.it/notizie/teatro/torino-la-vi-edizione-di-lingue-scena" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2006</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Orlando furioso</span><span class="itaca-workshop-sub">da Ludovico Ariosto · edizione riportata nel curriculum</span></div><a class="itaca-workshop-source" href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2005</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">La guerra</span><span class="itaca-workshop-sub">di Carlo Goldoni</span></div><a class="itaca-workshop-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2004</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Turandot</span><span class="itaca-workshop-sub">di Carlo Gozzi e Giacomo Puccini</span></div><a class="itaca-workshop-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2003</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">I giganti della montagna</span><span class="itaca-workshop-sub">di Luigi Pirandello</span></div><a class="itaca-workshop-source" href="https://www.lsgobettitorino.edu.it/web2/attachments/article/11/Alotto.pdf" target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2002</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Le città invisibili</span><span class="itaca-workshop-sub">di Italo Calvino</span></div><a class="itaca-workshop-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li>
+              <li><span class="itaca-workshop-year">2001</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Il matto e la morte</span><span class="itaca-workshop-sub">di Dario Fo</span></div><a class="itaca-workshop-source" href="https://studylibit.com/doc/7561541/un-esperienza-di-pratica-teatrale-plurilingue-in-ambiente..." target="_blank" rel="noopener noreferrer">Fonte <span aria-hidden="true">↗</span></a></li></ol>
+          </div>
+          
+        </div>
+      </details>
+      <details class="itaca-workshop-card" id="lille" name="itaca-workshops">
+        <summary class="itaca-workshop-toggle">
+          <span class="itaca-workshop-art itaca-art-2"><img src="assets/workshop.webp" alt="" loading="lazy" /><span class="itaca-workshop-serial">02</span><span class="itaca-workshop-place">Lille</span></span>
+          <span class="itaca-workshop-heading"><span class="eyebrow">Atelier teatrali · Francia</span><span class="itaca-workshop-name">Laboratori teatrali a Lille</span><span class="itaca-workshop-meta">Lycée Louis Pasteur e Lycée Gaston Berger</span><span class="itaca-workshop-teaser">Un percorso internazionale di recitazione, ricerca scenica e creazione collettiva con gli studenti dei licei francesi.</span><span class="itaca-workshop-control">Scopri il progetto <span class="itaca-workshop-plus" aria-hidden="true">+</span></span></span>
+        </summary>
+        <div class="itaca-workshop-expanded">
+          <div class="itaca-workshop-prose"><p>Le attività formative dirette da Marco Alotto a Lille accompagnano gli studenti nell’incontro con il teatro attraverso la pratica: lavoro sul testo, uso della voce, costruzione dei personaggi, movimento scenico e relazione con gli altri interpreti.</p>
+          <p>Il percorso si sviluppa nei licei Louis Pasteur e Gaston Berger. In questa esperienza, anche il confronto fra lingue e culture diventa uno strumento per allenare ascolto, presenza e immaginazione. Un reportage di Euradio sul laboratorio del 2025 racconta un lavoro intensivo di cinque giorni seguito da due giornate di spettacoli, con il contributo di artisti di discipline diverse.</p>
+          <p>Le annualità registrate nel curriculum di Marco Alotto sono raccolte in un unico storico. Nella stessa città sono documentate inoltre le regie di La Tempête (2025) e Le Firmament (2026) presso il Centre culturel de La Madeleine, presentate qui come produzioni distinte dai laboratori scolastici.</p></div>
+          <div class="itaca-workshop-history">
+            <h2>Le annualità dei laboratori</h2>
+            <p class="itaca-workshop-history-lead">Ogni annualità qui elencata è registrata nel curriculum come laboratorio teatrale; per ciascun anno è indicata la scuola.</p>
+            <ol class="itaca-workshop-history-list"><li><span class="itaca-workshop-year">2026</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Gaston Berger · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2025</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Gaston Berger · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2024</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Gaston Berger · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2023</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2022</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2019</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2018</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2017</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2016</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2015</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2014</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li>
+              <li><span class="itaca-workshop-year">2013</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Lycée Louis Pasteur · Lille</span></div></li></ol>
+          </div>
+          <div class="itaca-workshop-references"><a href="https://euradio.fr/emission/Kkq2-leurope-vue-dici/3Wmj-des-lyceens-lillois-decouvrent-le-theatre-grace-a-un-metteur-en-scene-italien-leurope-vue-dici-112?page=5" target="_blank" rel="noopener noreferrer">Reportage Euradio sul laboratorio del 2025 <span aria-hidden="true">↗</span></a><a href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Curriculum artistico di Marco Alotto <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <details class="itaca-workshop-card" id="moncenisio" name="itaca-workshops">
+        <summary class="itaca-workshop-toggle">
+          <span class="itaca-workshop-art itaca-art-3"><img src="assets/workshop.webp" alt="" loading="lazy" /><span class="itaca-workshop-serial">03</span><span class="itaca-workshop-place">Moncenisio</span></span>
+          <span class="itaca-workshop-heading"><span class="eyebrow">Laboratori transfrontalieri · Italia e Francia</span><span class="itaca-workshop-name">Teatro al Colle del Moncenisio</span><span class="itaca-workshop-meta">Casa Comune franco-italiana · 1999–2013</span><span class="itaca-workshop-teaser">Percorsi di teatro condivisi fra giovani italiani e francesi, nel paesaggio e nella memoria delle Alpi.</span><span class="itaca-workshop-control">Scopri il progetto <span class="itaca-workshop-plus" aria-hidden="true">+</span></span></span>
+        </summary>
+        <div class="itaca-workshop-expanded">
+          <div class="itaca-workshop-prose"><p>Al Colle del Moncenisio, alla frontiera fra Italia e Francia, il teatro diventa un territorio di incontro. I laboratori condotti con giovani dei due Paesi mettono in gioco la lingua, la presenza scenica e la creazione di un racconto comune, intrecciando formazione attoriale e dialogo interculturale.</p>
+          <p>Le esperienze hanno luogo presso la Casa Comune franco-italiana e, secondo il curriculum di Marco Alotto, si concludono con spettacoli nati dai laboratori. Gli allestimenti attraversano memoria, storia e territori: dai racconti di confine alle trasformazioni sociali, dalle narrazioni poetiche alla Rivoluzione francese.</p>
+          <p>Lo storico raccoglie i lavori documentati dal 1999 al 2013, comprese le due annualità di Mon cher Cenis. Gli anni non presenti nell’elenco non sono attribuiti a un’edizione non documentata.</p></div>
+          <div class="itaca-workshop-history">
+            <h2>Gli esiti scenici dei laboratori</h2>
+            <p class="itaca-workshop-history-lead">Titoli e annualità riportati nel curriculum di Marco Alotto.</p>
+            <ol class="itaca-workshop-history-list"><li><span class="itaca-workshop-year">2013</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">14 juillet 1789 – La presa della Bastiglia</span></div></li>
+              <li><span class="itaca-workshop-year">2012</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Al banchetto dei sensi</span></div></li>
+              <li><span class="itaca-workshop-year">2011</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Fortezze di pietra</span></div></li>
+              <li><span class="itaca-workshop-year">2010</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Il confine, una linea immaginaria</span></div></li>
+              <li><span class="itaca-workshop-year">2008</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">L’amore verrà dopo A.V.V.</span></div></li>
+              <li><span class="itaca-workshop-year">2007</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Sulle labbra degli alberi</span></div></li>
+              <li><span class="itaca-workshop-year">2005</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">La guerra è altrove</span></div></li>
+              <li><span class="itaca-workshop-year">2004</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Transumanze</span></div></li>
+              <li><span class="itaca-workshop-year">2003</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Acque</span></div></li>
+              <li><span class="itaca-workshop-year">2002</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">A… Annibale</span></div></li>
+              <li><span class="itaca-workshop-year">2001</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Banchetto reale</span></div></li>
+              <li><span class="itaca-workshop-year">2000</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Mon cher Cenis</span></div></li>
+              <li><span class="itaca-workshop-year">1999</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Mon cher Cenis</span></div></li></ol>
+          </div>
+          <div class="itaca-workshop-references"><a href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Curriculum artistico di Marco Alotto <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <details class="itaca-workshop-card" id="alcalá" name="itaca-workshops">
+        <summary class="itaca-workshop-toggle">
+          <span class="itaca-workshop-art itaca-art-4"><img src="assets/workshop.webp" alt="" loading="lazy" /><span class="itaca-workshop-serial">04</span><span class="itaca-workshop-place">Alcalá</span></span>
+          <span class="itaca-workshop-heading"><span class="eyebrow">Laboratori e creazione scenica · Spagna</span><span class="itaca-workshop-name">Teatro ad Alcalá de Henares</span><span class="itaca-workshop-meta">Istituto Antonio Machado · area di Madrid</span><span class="itaca-workshop-teaser">La creazione teatrale in dialogo con gli studenti spagnoli, dalla parola al gesto e alla musica.</span><span class="itaca-workshop-control">Scopri il progetto <span class="itaca-workshop-plus" aria-hidden="true">+</span></span></span>
+        </summary>
+        <div class="itaca-workshop-expanded">
+          <div class="itaca-workshop-prose"><p>Ad Alcalá de Henares, città di Cervantes, le esperienze di teatro con i giovani si intrecciano all’interpretazione dei classici. Nel lavoro internazionale di Marco Alotto, la recitazione è occasione per confrontare lingue e immaginari culturali e dare forma a una presenza scenica comune.</p>
+          <p>Il compositore Nicola Segatta documenta la realizzazione di laboratori teatrali con momenti d’improvvisazione musicale presso l’Istituto Antonio Machado, nel quadro delle collaborazioni con Marco Alotto. Il curriculum di quest’ultimo registra nel 2025 la regia di Don Chisciotte play al Teatro Salone Cervantes di Alcalá de Henares.</p>
+          <p>Il laboratorio scolastico e la produzione del 2025 sono testimonianze distinte di un’attività teatrale in Spagna: non vengono presentati come la stessa iniziativa, perché le fonti non ne precisano un rapporto organizzativo diretto.</p></div>
+          <div class="itaca-workshop-history">
+            <h2>Attività documentate</h2>
+            <p class="itaca-workshop-history-lead">Le fonti attestano il laboratorio scolastico senza indicarne qui un’annualità esatta; la produzione teatrale è datata nel curriculum.</p>
+            <ol class="itaca-workshop-history-list"><li><span class="itaca-workshop-year">2025</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Don Chisciotte play</span><span class="itaca-workshop-sub">regia di Marco Alotto · Teatro Salone Cervantes, Alcalá de Henares</span></div></li>
+              <li><span class="itaca-workshop-year">—</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Laboratori teatrali all’Istituto Antonio Machado</span><span class="itaca-workshop-sub">attività ricordate nella biografia di Nicola Segatta</span></div></li></ol>
+          </div>
+          <div class="itaca-workshop-references"><a href="https://www.musicariva.org/en/nicolasegatta" target="_blank" rel="noopener noreferrer">La collaborazione raccontata da Nicola Segatta <span aria-hidden="true">↗</span></a><a href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Curriculum artistico di Marco Alotto <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <details class="itaca-workshop-card" id="courneuve" name="itaca-workshops">
+        <summary class="itaca-workshop-toggle">
+          <span class="itaca-workshop-art itaca-art-5"><img src="assets/workshop.webp" alt="" loading="lazy" /><span class="itaca-workshop-serial">05</span><span class="itaca-workshop-place">Parigi</span></span>
+          <span class="itaca-workshop-heading"><span class="eyebrow">Teatro e comunità · Francia e Italia</span><span class="itaca-workshop-name">Da Porta Palazzo a La Courneuve</span><span class="itaca-workshop-meta">2006 · Torino e area parigina</span><span class="itaca-workshop-teaser">Un percorso di teatro e comunità che mette in relazione quartieri, culture e storie di migrazione.</span><span class="itaca-workshop-control">Scopri il progetto <span class="itaca-workshop-plus" aria-hidden="true">+</span></span></span>
+        </summary>
+        <div class="itaca-workshop-expanded">
+          <div class="itaca-workshop-prose"><p>Il progetto Sentieri metropolitani collega il quartiere di Porta Palazzo a Torino con La Courneuve, nella periferia di Parigi. Due territori urbani diversi diventano luoghi di ascolto, confronto e relazione: il teatro si misura con esperienze di vita, identità culturali e forme della convivenza.</p>
+          <p>Nel percorso artistico di Marco Alotto, il lavoro sulla scena incontra le pratiche del teatro di comunità e la dimensione multiculturale. La partecipazione non si esaurisce nella rappresentazione: raccontare e ascoltare significa anche riconoscere le voci presenti nello spazio urbano.</p>
+          <p>Il curriculum registra Sentieri metropolitani nel 2006. Non sono indicate ulteriori annualità di questo specifico progetto; l’archivio ne presenta quindi l’esperienza documentata.</p></div>
+          <div class="itaca-workshop-history">
+            <h2>L’esperienza registrata</h2>
+            <p class="itaca-workshop-history-lead">Progetto di teatro e comunità documentato nel curriculum artistico.</p>
+            <ol class="itaca-workshop-history-list"><li><span class="itaca-workshop-year">2006</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Sentieri metropolitani</span><span class="itaca-workshop-sub">Porta Palazzo (Torino) e La Courneuve (Francia)</span></div></li></ol>
+          </div>
+          <div class="itaca-workshop-references"><a href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Curriculum artistico di Marco Alotto <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+      <details class="itaca-workshop-card" id="cracovia" name="itaca-workshops">
+        <summary class="itaca-workshop-toggle">
+          <span class="itaca-workshop-art itaca-art-6"><img src="assets/workshop.webp" alt="" loading="lazy" /><span class="itaca-workshop-serial">06</span><span class="itaca-workshop-place">Cracovia</span></span>
+          <span class="itaca-workshop-heading"><span class="eyebrow">Teatro e memoria · Polonia</span><span class="itaca-workshop-name">Progetti teatrali a Cracovia</span><span class="itaca-workshop-meta">Treno della Memoria · Terra del Fuoco</span><span class="itaca-workshop-teaser">Spettacoli e percorsi di teatro civile che portano la scena nei luoghi della memoria europea.</span><span class="itaca-workshop-control">Scopri il progetto <span class="itaca-workshop-plus" aria-hidden="true">+</span></span></span>
+        </summary>
+        <div class="itaca-workshop-expanded">
+          <div class="itaca-workshop-prose"><p>Le esperienze di Marco Alotto a Cracovia intrecciano la produzione teatrale con la memoria del Novecento. Le vicende personali e i grandi eventi storici trovano spazio in spettacoli che interrogano le responsabilità individuali e collettive, il linguaggio della violenza e il valore della testimonianza.</p>
+          <p>Nel curriculum queste attività sono associate al Treno della Memoria e all’associazione Terra del Fuoco. Le opere attraversano il rapporto fra generazioni e storia, dalla persecuzione nazista ai processi del dopoguerra, accostando il teatro alla formazione della coscienza civile.</p>
+          <p>Le annualità raccolte di seguito sono documentate come produzioni e progetti teatrali: non vengono tutte definite workshop di recitazione, poiché il curriculum non le classifica in questo modo.</p></div>
+          <div class="itaca-workshop-history">
+            <h2>Le produzioni e i progetti documentati</h2>
+            <p class="itaca-workshop-history-lead">Spettacoli legati alle attività a Cracovia e ai percorsi di memoria.</p>
+            <ol class="itaca-workshop-history-list"><li><span class="itaca-workshop-year">2012</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">L’istruttoria</span><span class="itaca-workshop-sub">da Peter Weiss</span></div></li>
+              <li><span class="itaca-workshop-year">2011</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">L’istruttoria</span><span class="itaca-workshop-sub">da Peter Weiss</span></div></li>
+              <li><span class="itaca-workshop-year">2010</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">L’amico ritrovato</span><span class="itaca-workshop-sub">da Fred Uhlman</span></div></li>
+              <li><span class="itaca-workshop-year">2009</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Hans e Greta nel bunker del Führer</span><span class="itaca-workshop-sub">da Helga Schneider</span></div></li>
+              <li><span class="itaca-workshop-year">2008</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">La città dalle cento fontane</span><span class="itaca-workshop-sub">di Marco Alotto</span></div></li>
+              <li><span class="itaca-workshop-year">2007</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Il piacere dell’odio</span><span class="itaca-workshop-sub">di Marco Alotto</span></div></li>
+              <li><span class="itaca-workshop-year">2003</span><div class="itaca-workshop-history-text"><span class="itaca-workshop-work">Fonoassorbente</span><span class="itaca-workshop-sub">spettacolo plurilingue</span></div></li></ol>
+          </div>
+          <div class="itaca-workshop-references"><a href="assets/Marco_Alotto_Curriculum_Artistico_2026.pdf" >Curriculum artistico di Marco Alotto <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </details>
+    </div>
+    <a class="back-link" href="scuola.html">← Torna alla sezione La scuola di recitazione</a>
+  </div></section>
+</main>
 <footer class="site-footer"><div class="footer-inner"><div><span class="footer-brand">ITACA</span> <span>Associazione Teatrale</span></div><div>Torino · Via Cibrario 39</div><a href="contatti.html">Contatti <span aria-hidden="true">↗</span></a></div></footer>
 <script src="site.js?v=mobile-accordion-2" defer></script>
 </body></html>
