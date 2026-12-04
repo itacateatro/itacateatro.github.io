@@ -1,0 +1,35 @@
+/* ITACA: mappa nel pannello esterno al layout, senza tagli ai bordi delle schede. */
+.itaca-paint-card[data-itaca-country]{font:inherit;appearance:none;-webkit-appearance:none;cursor:pointer}
+.itaca-places-modal[hidden]{display:none!important}
+.itaca-places-modal{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;pointer-events:none}
+.itaca-places-screen{position:absolute;inset:0;background:rgba(35,12,24,.66);opacity:0;pointer-events:none;transition:opacity .15s ease}
+.itaca-places-modal.is-pinned .itaca-places-screen{opacity:1;pointer-events:auto}
+.itaca-places-window{position:relative;width:min(995px,calc(100vw - 28px));max-height:calc(100dvh - 26px);border:1px solid #c69b72;border-radius:20px;overflow:hidden;background:#f8f0e5;box-shadow:0 26px 90px rgba(27,8,17,.4);pointer-events:none;display:flex;flex-direction:column;color:#5a2030}
+.itaca-places-modal.is-pinned .itaca-places-window{pointer-events:auto}
+.itaca-places-top{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px 27px 8px;flex:none}
+.itaca-places-kicker{font:700 10px/1.5 Arial,sans-serif;letter-spacing:.18em;color:#a87961;margin:0 0 4px}
+.itaca-places-top h2{font:italic 400 clamp(29px,3.8vw,42px)/1.15 Georgia,serif;color:#71233b;margin:0}
+.itaca-places-close{border:1px solid #d5b39a;background:#fff9f0;color:#75233c;width:40px;height:40px;border-radius:50%;font:26px/1 Arial,sans-serif;cursor:pointer}
+.itaca-places-close:hover{background:#e8d0bb}
+.itaca-places-viewport{padding:0 15px;min-height:0;overflow:auto;overscroll-behavior:contain}
+.itaca-map-svg{display:block;width:100%;height:auto;margin:auto;max-height:min(67vh,550px);overflow:visible}
+.itaca-map-land,.itaca-map-zoom-land{fill:#e2c6ac;stroke:#873e4d;stroke-width:1.55;stroke-linejoin:round;stroke-linecap:round}
+.itaca-map-zoom-land{fill:#e6cbb0;stroke-width:1.35}
+.itaca-map-inset-bg{fill:#f1e5d6;stroke:#d9b6a1;stroke-width:1.6}
+.itaca-map-inset-border{fill:none;stroke:#c8a58d;stroke-width:1.1}
+.itaca-map-section-title{font:600 16px Georgia,serif;letter-spacing:.04em;fill:#9d5a5d}
+.itaca-map-link{stroke:#8c4858;stroke-width:1.45;stroke-linecap:round}
+.itaca-map-ring{fill:#f9eed8;stroke:#7b2740;stroke-width:2}
+.itaca-map-center{fill:#9c1e3d}
+.itaca-map-small-dot{fill:#8c2343;stroke:#f6dfbb;stroke-width:1.25}
+.itaca-map-label-bg{fill:#fffaf0;stroke:#ac7c69;stroke-width:1}
+.itaca-map-label{font:600 16px Georgia,serif;fill:#6b223a}
+.itaca-places-bottom{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:3px 27px 17px;font:italic 13px/1.4 Georgia,serif;color:#8b6a61}
+.itaca-places-more{font:600 12px/1.5 Arial,sans-serif;color:#94334c;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){
+ .itaca-places-top{padding:14px 15px 7px}
+ .itaca-places-viewport{padding:0 8px;overflow-x:auto}
+ .itaca-map-svg{width:850px;max-width:none;max-height:none}
+ .itaca-places-bottom{padding:4px 15px 13px}
+}
+@media(prefers-reduced-motion:reduce){.itaca-places-screen{transition:none}}
