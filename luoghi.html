@@ -15,6 +15,18 @@
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="styles.css?v=testata-unica-20261203" />
   <link rel="stylesheet" href="itaca-atelier-v3.css?v=testata-unica-20261203" />
+
+  <style>
+    /* Località tratte dal curriculum artistico di Marco Alotto, edizione 2026. */
+    body[data-page="luoghi"] .itaca-paint-card{font:inherit;cursor:pointer;appearance:none;-webkit-appearance:none;}
+    body[data-page="luoghi"] .itaca-paint-card-cities{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:17px 12px;background:rgba(70,20,34,.95);color:#fff3dd;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease;text-align:center;overflow-y:auto;}
+    body[data-page="luoghi"] .itaca-paint-cities-heading{font:700 10px/1.35 Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#f1c99b;}
+    body[data-page="luoghi"] .itaca-paint-cities-list{font:400 clamp(14px,1.17vw,17px)/1.55 Georgia,serif;overflow-wrap:anywhere;}
+    @media(hover:hover) and (pointer:fine){body[data-page="luoghi"] .itaca-paint-card:hover .itaca-paint-card-cities{opacity:1;visibility:visible;}}
+    body[data-page="luoghi"] .itaca-paint-card:focus-visible .itaca-paint-card-cities,body[data-page="luoghi"] .itaca-paint-card[aria-expanded="true"] .itaca-paint-card-cities{opacity:1;visibility:visible;}
+    @media(max-width:600px){body[data-page="luoghi"] .itaca-paint-card-cities{padding:10px 9px;gap:7px;}body[data-page="luoghi"] .itaca-paint-cities-list{font-size:13px;line-height:1.42;}}
+    @media(prefers-reduced-motion:reduce){body[data-page="luoghi"] .itaca-paint-card-cities{transition:none;}}
+  </style>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
 <body data-page="luoghi">
@@ -45,17 +57,30 @@
     <div class="itaca-paint-heading"><h1 id="itaca-paint-title">I luoghi di Itaca</h1></div>
     <p class="itaca-paint-subtitle">i teatri e le strade che portano ad Itaca</p>
     <nav class="itaca-paint-countries" aria-label="Esplora i paesi di Itaca">
-      <a class="itaca-paint-card" id="italia" href="#italia" aria-label="Esplora Italia"><img src="assets/itaca-incisione-italia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Italia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></a>
-      <a class="itaca-paint-card" id="francia" href="#francia" aria-label="Esplora Francia"><img src="assets/itaca-incisione-francia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Francia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></a>
-      <a class="itaca-paint-card" id="polonia" href="#polonia" aria-label="Esplora Polonia"><img src="assets/itaca-incisione-polonia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Polonia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></a>
-      <a class="itaca-paint-card" id="spagna" href="#spagna" aria-label="Esplora Spagna"><img src="assets/itaca-incisione-spagna-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Spagna</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></a>
-      <a class="itaca-paint-card" id="germania" href="#germania" aria-label="Esplora Germania"><img src="assets/itaca-incisione-germania-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Germania</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></a>
-      <a class="itaca-paint-card" id="irlanda" href="#irlanda" aria-label="Esplora Irlanda"><img src="assets/itaca-incisione-irlanda-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Irlanda</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></a>
+      <button class="itaca-paint-card" id="italia" type="button" aria-label="Mostra le località documentate in Italia" aria-expanded="false"><img src="assets/itaca-incisione-italia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Italia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span><span class="itaca-paint-card-cities"><span class="itaca-paint-cities-heading">Località documentate</span><span class="itaca-paint-cities-list">Torino · Milano · Catania · Genova · Trento · Pergine Valsugana · Condove · Susa · Ovada · Avigliana · Lerma · Trieste · Bologna</span></span></button>
+      <button class="itaca-paint-card" id="francia" type="button" aria-label="Mostra le località documentate in Francia" aria-expanded="false"><img src="assets/itaca-incisione-francia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Francia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span><span class="itaca-paint-card-cities"><span class="itaca-paint-cities-heading">Località documentate</span><span class="itaca-paint-cities-list">Lille · Avignone · La Courneuve</span></span></button>
+      <button class="itaca-paint-card" id="polonia" type="button" aria-label="Mostra le località documentate in Polonia" aria-expanded="false"><img src="assets/itaca-incisione-polonia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Polonia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span><span class="itaca-paint-card-cities"><span class="itaca-paint-cities-heading">Località documentate</span><span class="itaca-paint-cities-list">Cracovia</span></span></button>
+      <button class="itaca-paint-card" id="spagna" type="button" aria-label="Mostra le località documentate in Spagna" aria-expanded="false"><img src="assets/itaca-incisione-spagna-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Spagna</span><span class="itaca-paint-card-mark" aria-hidden="true"></span><span class="itaca-paint-card-cities"><span class="itaca-paint-cities-heading">Località documentate</span><span class="itaca-paint-cities-list">Alcalá de Henares</span></span></button>
+      <button class="itaca-paint-card" id="germania" type="button" aria-label="Mostra le località documentate in Germania" aria-expanded="false"><img src="assets/itaca-incisione-germania-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Germania</span><span class="itaca-paint-card-mark" aria-hidden="true"></span><span class="itaca-paint-card-cities"><span class="itaca-paint-cities-heading">Località documentate</span><span class="itaca-paint-cities-list">Non specificate nel CV</span></span></button>
+      <button class="itaca-paint-card" id="irlanda" type="button" aria-label="Mostra le località documentate in Irlanda" aria-expanded="false"><img src="assets/itaca-incisione-irlanda-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Irlanda</span><span class="itaca-paint-card-mark" aria-hidden="true"></span><span class="itaca-paint-card-cities"><span class="itaca-paint-cities-heading">Località documentate</span><span class="itaca-paint-cities-list">Non specificate nel CV</span></span></button>
     </nav>
   </div>
 </section>
 <div class="page-container itaca-paint-return"><a class="back-link" href="index.html">← Torna alla Home</a></div>
 </main>
 <footer class="site-footer"><div class="footer-inner"><div><span class="footer-brand">ITACA</span> <span>Associazione Teatrale</span></div><div>Torino · Via Cibrario 39</div><a href="contatti.html">Contatti <span aria-hidden="true">↗</span></a></div></footer>
+
+<script>
+document.querySelectorAll('body[data-page="luoghi"] .itaca-paint-card').forEach(card=>{
+  card.addEventListener('click',()=>{
+    const next=card.getAttribute('aria-expanded')!=='true';
+    document.querySelectorAll('body[data-page="luoghi"] .itaca-paint-card').forEach(other=>other.setAttribute('aria-expanded','false'));
+    card.setAttribute('aria-expanded',String(next));
+  });
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape')document.querySelectorAll('body[data-page="luoghi"] .itaca-paint-card').forEach(card=>card.setAttribute('aria-expanded','false'));
+});
+</script>
 <script src="site.js?v=mobile-accordion-2" defer></script>
 </body></html>
