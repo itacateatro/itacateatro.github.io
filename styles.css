@@ -1850,3 +1850,22 @@ body[data-page="index"] .landing-inner > .home-introduction{
 @media(max-width:600px) and (orientation:portrait){
   body[data-page="index"] main > .landing-quote-kavafis{margin:26px auto 27px}
 }
+
+
+/* Collegamenti ufficiali dei musicisti nella scheda della compagnia */
+.team-musician-link{
+  align-self:flex-start;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  margin-top:17px;
+  padding-bottom:5px;
+  border-bottom:1px solid #c99655;
+  font:700 12px/1.35 var(--sans);
+  color:#970b24;
+  text-decoration:none;
+  transition:color .2s,border-color .2s;
+}
+.team-musician-link:hover,
+.team-musician-link:focus-visible{color:#680319;border-color:#680319}
+.team-musician-link span{font-size:14px}
