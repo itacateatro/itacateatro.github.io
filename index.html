@@ -57,7 +57,12 @@
       display:none;
     }
     body[data-page="index"] .itaca-paint-subtitle {
+      font:700 clamp(12px,1.05vw,15px)/1.5 var(--sans);
+      letter-spacing:.18em;
+      text-transform:uppercase;
       font-style:normal;
+      color:#a8753b;
+      margin-top:12px;
     }
     /* Sagoma della Scuola: leggero spostamento verso sinistra. */
     body[data-page="index"] .landing-school > .decor-island {
@@ -129,7 +134,7 @@
 <section class="itaca-paint-places" aria-labelledby="itaca-paint-title">
   <div class="itaca-paint-copy">
     <div class="itaca-paint-heading"><h2 id="itaca-paint-title">I luoghi di Itaca</h2></div>
-    <p class="itaca-paint-subtitle">i teatri che portano ad Itaca</p>
+    <p class="itaca-paint-subtitle">I TEATRI CHE PORTANO AD ITACA</p>
     <nav class="itaca-paint-countries" aria-label="Esplora i paesi di Itaca">
       <button class="itaca-paint-card" type="button" data-itaca-country="italia" aria-label="Mostra la cartina di Italia con le località"><img src="assets/itaca-incisione-italia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Italia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></button>
       <button class="itaca-paint-card" type="button" data-itaca-country="francia" aria-label="Mostra la cartina di Francia con le località"><img src="assets/itaca-incisione-francia-20261105.webp" width="460" height="492" alt="" loading="lazy" decoding="async" /><span class="itaca-paint-card-label">Francia</span><span class="itaca-paint-card-mark" aria-hidden="true"></span></button>
