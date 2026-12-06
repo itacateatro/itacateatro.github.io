@@ -102,6 +102,15 @@
 .itaca-places-modal .itaca-map-land,
 .itaca-places-modal .itaca-map-zoom-land{stroke-width:1.55}
 .itaca-places-modal .itaca-map-label{font-size:16px}
+
+/* Etichette comparabili in pixel visualizzati ad Alcalá de Henares:
+   le SVG più alte vengono scalate maggiormente nel riquadro uniforme. */
+.itaca-places-modal[data-country="italia"] .itaca-map-label{font-size:26px}
+.itaca-places-modal[data-country="francia"] .itaca-map-label{font-size:27px}
+.itaca-places-modal[data-country="polonia"] .itaca-map-label{font-size:23px}
+.itaca-places-modal[data-country="germania"] .itaca-map-label{font-size:27px}
+.itaca-places-modal[data-country="irlanda"] .itaca-map-label{font-size:27px}
+
 @media(max-width:700px){
  .itaca-places-modal .itaca-places-window{
   width:min(348px,calc(100vw - 20px));
