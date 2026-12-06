@@ -16,8 +16,9 @@
   <link rel="stylesheet" href="styles.css?v=tendine-dirette-20261206" />
   <style>
 /* Workshop: un'unica tipologia di scheda con contenuto espandibile e storico. */
-body[data-page="workshop"] .itaca-workshops-intro{max-width:970px;margin:0 auto 39px;text-align:center}
+body[data-page="workshop"] .itaca-workshops-intro{max-width:970px;margin:0 0 39px;text-align:left}
 body[data-page="workshop"] .itaca-workshops-intro p{font:400 clamp(18px,1.65vw,23px)/1.52 var(--serif);color:#4d3733}
+body[data-page="workshop"] .itaca-workshops-intro p + p{margin-top:12px}
 body[data-page="workshop"] .itaca-workshops-list{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
 body[data-page="workshop"] .itaca-workshop-card{min-width:0;background:#fffcf8;border:1px solid #e2d3c4;box-shadow:0 10px 28px rgba(67,27,30,.065);overflow:hidden;align-self:start}
 body[data-page="workshop"] .itaca-workshop-toggle{display:grid;grid-template-columns:minmax(210px,29%) minmax(0,1fr);gap:0;cursor:pointer;list-style:none;align-items:stretch}
@@ -103,7 +104,7 @@ body[data-page="workshop"] .itaca-workshop-sub{font-size:13px}
 <main id="contenuto">
   <section class="page-heading"><div class="page-container"><p class="eyebrow">ITACA · La scuola di recitazione</p><h1>I workshop</h1></div></section>
   <section class="page-content itaca-detail-page"><div class="page-container">
-    <div class="itaca-workshops-intro"><p>Progetti di formazione, laboratori interculturali e studi teatrali che hanno portato ITACA a lavorare con scuole di recitazione e teatri di tutta Europa. Seleziona un progetto per scoprirne la storia e le diverse edizioni.</p></div>
+    <div class="itaca-workshops-intro"><p>Progetti di formazione, laboratori interculturali e studi teatrali che ITACA ha portato nelle scuole di recitazione e nei teatri italiani ed europei.</p><p>Seleziona un progetto per scoprirne la storia e le diverse edizioni.</p></div>
     <div class="itaca-workshops-list">
       <details class="itaca-workshop-card" id="lingue-in-scena" name="itaca-workshops">
         <summary class="itaca-workshop-toggle">
