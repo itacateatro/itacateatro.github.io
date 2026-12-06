@@ -36,6 +36,34 @@
         font-size: clamp(22px, 5.4vw, 30px);
       }
     }
+    /* Home: I luoghi di Itaca senza panorama, con titolo come La compagnia e La scuola. */
+    body[data-page="index"] .itaca-paint-places .itaca-paint-copy {
+      margin:0 auto;
+      padding-top:clamp(38px,4.5vw,70px);
+    }
+    body[data-page="index"] .itaca-paint-heading h2 {
+      font:400 clamp(38px,4.65vw,73px)/.98 var(--serif);
+      font-style:normal;
+      letter-spacing:-.05em;
+      color:#651b28;
+    }
+    @media(min-width:901px) {
+      body[data-page="index"] .itaca-paint-heading h2 {
+        font-size:clamp(30px,2.8vw,51px);
+        line-height:1.08;
+      }
+    }
+    @media(max-width:900px) {
+      body[data-page="index"] .itaca-paint-heading h2 {
+        font-size:clamp(40px,7vw,70px);
+      }
+    }
+    @media(max-width:600px) {
+      body[data-page="index"] .itaca-paint-heading h2 {
+        font-size:clamp(42px,9.5vw,60px);
+        line-height:1.07;
+      }
+    }
   </style>
   <link rel="stylesheet" href="itaca-luoghi-maps.css?v=20261204-3" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -83,7 +111,6 @@
 
 </div></section>
 <section class="itaca-paint-places" aria-labelledby="itaca-paint-title">
-  <div class="itaca-paint-landscape" aria-hidden="true"><img src="assets/itaca-panorama-riferimento-20261105.webp" width="1536" height="488" alt="" loading="lazy" decoding="async" /></div>
   <div class="itaca-paint-copy">
     <div class="itaca-paint-heading"><h2 id="itaca-paint-title">I luoghi di Itaca</h2></div>
     <p class="itaca-paint-subtitle">i teatri che portano ad Itaca</p>
