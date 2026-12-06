@@ -15,6 +15,62 @@
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="styles.css?v=tendine-dirette-20261206" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <style>
+    /* Il logo mantiene le proporzioni originali e condivide il fondo con il box. */
+    body[data-page="progetti"] .itaca-project-spotlight{
+      background:#faf3e6;
+      align-items:stretch;
+    }
+    body[data-page="progetti"] .itaca-project-logo-panel{
+      display:flex;align-items:center;justify-content:center;
+      min-height:310px;padding:clamp(22px,3.8vw,52px);
+      background:#faf3e6;isolation:auto;
+    }
+    body[data-page="progetti"] .itaca-project-logo-panel::after{display:none}
+    body[data-page="progetti"] .itaca-project-logo-panel img{
+      position:static;inset:auto;display:block;
+      width:100%;height:auto;max-height:300px;
+      object-fit:contain;filter:none;
+    }
+    body[data-page="progetti"] .itaca-project-spotlight .itaca-spotlight-body{
+      background:#faf3e6;padding:clamp(30px,4.2vw,62px);
+    }
+    body[data-page="progetti"] .itaca-project-details{margin-top:27px;border-top:1px solid #d5bd9e}
+    body[data-page="progetti"] .itaca-project-details summary{
+      display:flex;align-items:center;justify-content:space-between;gap:14px;
+      padding:17px 0;list-style:none;cursor:pointer;
+      font:600 13px/1.35 var(--sans);letter-spacing:.07em;
+      text-transform:uppercase;color:#91172e;
+    }
+    body[data-page="progetti"] .itaca-project-details summary::-webkit-details-marker{display:none}
+    body[data-page="progetti"] .itaca-project-details summary:focus-visible{
+      outline:2px solid #a87b49;outline-offset:3px;
+    }
+    body[data-page="progetti"] .itaca-project-toggle-symbol{
+      flex:none;font:400 27px/1 var(--serif);color:#ab7944;
+    }
+    body[data-page="progetti"] .itaca-project-details[open] .itaca-project-toggle-symbol{
+      transform:rotate(45deg);
+    }
+    body[data-page="progetti"] .itaca-project-details-content{padding:3px 0 5px}
+    body[data-page="progetti"] .itaca-project-details-content p{
+      font:400 clamp(16px,1.35vw,19px)/1.6 var(--serif);
+      color:#52413a;margin:0 0 20px;
+    }
+    body[data-page="progetti"] .itaca-project-details-content p strong{color:#8e1630}
+    body[data-page="progetti"] .itaca-project-details-content p em{color:#8e1630}
+    body[data-page="progetti"] .itaca-project-details-content .itaca-project-visit{margin:5px 0 18px}
+    @media(max-width:900px){
+      body[data-page="progetti"] .itaca-project-logo-panel{min-height:210px;padding:28px 8%}
+      body[data-page="progetti"] .itaca-project-logo-panel img{max-width:640px;max-height:220px}
+      body[data-page="progetti"] .itaca-project-spotlight .itaca-spotlight-body{padding:28px 7% 36px}
+    }
+    @media(max-width:600px){
+      body[data-page="progetti"] .itaca-project-logo-panel{min-height:155px;padding:23px 20px 10px}
+      body[data-page="progetti"] .itaca-project-logo-panel img{max-height:155px}
+      body[data-page="progetti"] .itaca-project-details-content p{font-size:16px}
+    }
+  </style>
 </head>
 <body data-page="progetti">
 <a href="#contenuto" class="skip-link">Vai al contenuto</a>
@@ -36,12 +92,25 @@
 </header>
 <main id="contenuto"><section class="page-heading"><div class="page-container"><p class="eyebrow">ITACA · La compagnia</p><h1>Progetti e collaborazioni</h1></div></section><section class="page-content itaca-detail-page"><div class="page-container">
   
-  <article class="itaca-spotlight itaca-project-spotlight"><div class="itaca-spotlight-art"><img src="assets/progetti.webp" alt="" loading="lazy" /><span class="itaca-spotlight-overlay">ITACA <span>·</span> Collaborazioni</span></div><div class="itaca-spotlight-body"><span class="eyebrow">01 · Collaborazione</span><h3>Treno della Memoria</h3><span class="itaca-gold-line" aria-hidden="true"></span>
+  <article class="itaca-spotlight itaca-project-spotlight">
+    <div class="itaca-spotlight-art itaca-project-logo-panel">
+      <img src="assets/logo-treno-della-memoria.svg" alt="Logo Treno della Memoria" loading="eager" width="1030" height="305" />
+    </div>
+    <div class="itaca-spotlight-body">
+      <span class="eyebrow">01 · Collaborazione</span>
+      <h3>Treno della Memoria</h3>
+      <span class="itaca-gold-line" aria-hidden="true"></span>
+      <details class="itaca-project-details">
+        <summary>Scopri il progetto <span class="itaca-project-toggle-symbol" aria-hidden="true">+</span></summary>
+        <div class="itaca-project-details-content">
     <p>Il <strong>Treno della Memoria</strong> è un percorso educativo e culturale che unisce preparazione storica, viaggio e cittadinanza attiva. Attraverso laboratori e momenti di confronto, accompagna giovani provenienti da tutta Italia nei luoghi della deportazione e della Shoah, tra Cracovia, Auschwitz e Birkenau. L’esperienza prosegue anche al ritorno, con attività di restituzione e condivisione nelle comunità.</p>
     <p><strong>Il teatro è parte integrante di questo percorso.</strong> La collaborazione con ITACA porta il linguaggio della scena nei luoghi della memoria, trasformando il racconto storico in un’occasione di ascolto, riflessione e partecipazione. Fra i lavori realizzati nell’ambito di queste esperienze figurano <em>Ghetto</em>, a Cracovia, e <em>Docce</em>, a Birkenau, con la regia di <strong>Marco Alotto</strong>.</p>
     <p>Dal 2023 la compagnia ha inoltre presentato a Cracovia lo spettacolo <em>Bent</em>, inserito nel programma di un viaggio della memoria. Le rappresentazioni affiancano l’incontro con i luoghi e le testimonianze, invitando i partecipanti a interrogarsi su persecuzioni, discriminazioni e responsabilità individuale.</p>
     <a class="itaca-project-visit" href="https://www.trenodellamemoria.eu/" target="_blank" rel="noopener noreferrer" aria-label="Visita il sito ufficiale del Treno della Memoria">Visita il sito del Treno della Memoria <span aria-hidden="true">↗</span></a>
-  </div></article>
+        </div>
+      </details>
+    </div>
+  </article>
   
   <a class="back-link" href="index.html">← Torna alla Home</a>
 </div></section></main>
