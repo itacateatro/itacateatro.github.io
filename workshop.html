@@ -15,6 +15,15 @@
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="styles.css?v=tendine-dirette-20261206" />
   <style>
+    /* Avvicina il primo contenuto al titolo senza alterare font o impaginazione delle schede. */
+    body[data-page="workshop"] .page-heading{
+      min-height:0;
+      padding-bottom:clamp(27px,3.3vw,42px);
+    }
+    body[data-page="workshop"] .page-content{
+      padding-top:clamp(25px,3vw,40px);
+    }
+
 /* Workshop: un'unica tipologia di scheda con contenuto espandibile e storico. */
 body[data-page="workshop"] .itaca-workshops-intro{max-width:970px;margin:0 0 39px;text-align:left}
 body[data-page="workshop"] .itaca-workshops-intro p{font:400 clamp(18px,1.65vw,23px)/1.52 var(--serif);color:#4d3733}
