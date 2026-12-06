@@ -20,8 +20,17 @@ document.addEventListener('DOMContentLoaded', () => {
     toggle.addEventListener('click', event => {
       event.preventDefault();
       event.stopPropagation();
-      setSubmenu(toggle, toggle.getAttribute('aria-expanded') !== 'true');
+      const willOpen = toggle.getAttribute('aria-expanded') !== 'true';
+      submenuButtons.forEach(other => { if (other !== toggle) setSubmenu(other, false); });
+      setSubmenu(toggle, willOpen);
     });
+  });
+
+  // Clic fuori dalle voci: chiude le tendine senza navigare alle pagine intermedie.
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.main-nav .nav-group')) {
+      submenuButtons.forEach(toggle => setSubmenu(toggle, false));
+    }
   });
 
   if (button && nav) {

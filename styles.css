@@ -1889,3 +1889,55 @@ body[data-page="index"] .landing-inner > .home-introduction{
 .itaca-contact-email:hover,.itaca-contact-email:focus-visible{color:#bb1238;border-color:#bb1238}
 .itaca-contact-email span{flex:none;font-size:17px}
 @media(max-width:850px){.itaca-contact-grid{grid-template-columns:1fr;gap:18px}}
+
+/* Menu ITACA 2026: il testo principale apre direttamente la tendina */
+.nav-group > .main-link.submenu-toggle{
+  position:relative;
+  inset:auto;
+  left:auto;
+  right:auto;
+  top:auto;
+  display:inline-flex;
+  align-items:center;
+  gap:9px;
+  opacity:1;
+  width:auto;
+  border:0;
+  background:transparent;
+  padding:18px 0;
+  color:#171313;
+  font-family:inherit;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  text-align:left;
+  white-space:nowrap;
+  line-height:normal;
+  cursor:pointer;
+}
+.nav-group > .main-link.submenu-toggle:hover,
+.nav-group > .main-link.submenu-toggle:focus-visible,
+.nav-group > .main-link.submenu-toggle.active,
+.nav-group.submenu-open > .main-link.submenu-toggle{color:var(--red)}
+.nav-group > .main-link.submenu-toggle .submenu-caret{font-size:15px;line-height:1;opacity:.72;transition:transform .2s ease}
+.nav-group.submenu-open > .main-link.submenu-toggle .submenu-caret{transform:rotate(180deg)}
+.nav-group:hover>.submenu,.nav-group:focus-within>.submenu{display:none}
+.nav-group.submenu-open>.submenu{display:block}
+@media(min-width:901px) and (max-width:1260px){
+  .nav-group > .main-link.submenu-toggle{font-size:10px;letter-spacing:.11em}
+}
+@media(max-width:900px){
+  .main-nav .nav-group > .main-link.submenu-toggle{
+    display:flex;
+    width:100%;
+    justify-content:space-between;
+    font-size:14px;
+    letter-spacing:.09em;
+    border-bottom:1px solid #f0e8e2;
+    padding:16px 0;
+  }
+  .main-nav .nav-group:not(.submenu-open)>.submenu{display:none!important}
+  .main-nav .nav-group.submenu-open>.submenu{display:block!important}
+}
+@media(prefers-reduced-motion:reduce){.nav-group > .main-link.submenu-toggle .submenu-caret{transition:none}}
