@@ -33,3 +33,41 @@
  .itaca-places-bottom{padding:4px 15px 13px}
 }
 @media(prefers-reduced-motion:reduce){.itaca-places-screen{transition:none}}
+
+/* Anteprime delle nazioni compatte: solo cartina, nome del paese e città.
+   Il pulsante di chiusura appare solo quando la cartina è fissata con un clic. */
+.itaca-places-window{
+ width:min(610px,calc(100vw - 28px));
+ max-height:min(480px,calc(100dvh - 28px));
+ border-radius:14px;
+ box-shadow:0 16px 42px rgba(27,8,17,.24);
+}
+.itaca-places-top{
+ justify-content:center;
+ padding:12px 40px 4px;
+ text-align:center;
+}
+.itaca-places-top h2{
+ font:400 clamp(23px,2.8vw,30px)/1.2 Georgia,serif;
+}
+.itaca-places-kicker,.itaca-places-bottom,.itaca-map-section-title{display:none}
+.itaca-places-close{
+ display:none;
+ position:absolute;
+ right:10px;top:10px;
+ width:30px;height:30px;
+ font-size:20px;
+}
+.itaca-places-modal.is-pinned .itaca-places-close{display:block}
+.itaca-places-viewport{padding:0 10px 10px}
+.itaca-map-svg{max-height:min(47dvh,365px)}
+@media(max-width:700px){
+ .itaca-places-window{
+  width:calc(100vw - 20px);
+  max-height:calc(100dvh - 28px);
+ }
+ .itaca-places-top{padding:12px 34px 5px}
+ .itaca-places-viewport{padding:0 8px 8px;overflow-x:auto}
+ /* Le etichette delle città restano leggibili scorrendo la cartina in orizzontale. */
+ .itaca-map-svg{width:610px;min-width:610px;max-width:none;max-height:none}
+}
