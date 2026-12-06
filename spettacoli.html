@@ -15,6 +15,15 @@
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="styles.css?v=tendine-dirette-20261206" />
   <style>
+    /* Avvicina il primo contenuto al titolo senza alterare font o impaginazione delle schede. */
+    body[data-page="spettacoli"] .page-heading{
+      min-height:0;
+      padding-bottom:clamp(27px,3.3vw,42px);
+    }
+    body[data-page="spettacoli"] .page-content{
+      padding-top:clamp(25px,3vw,40px);
+    }
+
     /* Schede editoriali degli spettacoli: dettagli espandibili, accessibili e leggibili. */
     body[data-page="spettacoli"] .itaca-show-description {
       width:100%;
