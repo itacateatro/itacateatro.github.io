@@ -15,6 +15,15 @@
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="styles.css?v=tendine-dirette-20261206" />
   <style>
+    /* Avvicina il primo contenuto al titolo senza alterare font o impaginazione delle schede. */
+    body[data-page="formazione"] .page-heading{
+      min-height:0;
+      padding-bottom:clamp(27px,3.3vw,42px);
+    }
+    body[data-page="formazione"] .page-content{
+      padding-top:clamp(25px,3vw,40px);
+    }
+
     body[data-page="formazione"] .itaca-training-intro{max-width:980px;margin:0 auto 48px;text-align:left;}
     body[data-page="formazione"] .itaca-training-intro p{font:400 clamp(18px,1.65vw,24px)/1.52 var(--serif);color:#40312c;margin:0 0 17px}
     body[data-page="formazione"] .itaca-training-intro strong{font-weight:600;color:#971330}
