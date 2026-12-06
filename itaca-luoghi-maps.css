@@ -99,8 +99,9 @@
  max-width:100%;
  max-height:100%;
 }
+/* Spessore visivo costante, equivalente alla Spagna, a qualunque scala SVG. */
 .itaca-places-modal .itaca-map-land,
-.itaca-places-modal .itaca-map-zoom-land{stroke-width:1.55}
+.itaca-places-modal .itaca-map-zoom-land{stroke-width:1.4px;vector-effect:non-scaling-stroke}
 .itaca-places-modal .itaca-map-label{font-size:16px}
 
 /* Etichette comparabili in pixel visualizzati ad Alcalá de Henares:
