@@ -95,7 +95,7 @@
   
     /* A capo dedicati alla presentazione su smartphone, senza modificare il desktop. */
     body[data-page="index"] .home-intro-mobile-break { display:none; }
-    @media(max-width:600px) {
+    @media (max-width:600px), (orientation:landscape) and (max-width:1200px) and (max-height:600px) {
       body[data-page="index"] .home-introduction-copy {
         font-size:min(20px,4.65vw);
         line-height:1.48;
