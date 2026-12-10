@@ -92,6 +92,24 @@
         line-height:1.45;
       }
     }
+  
+    /* A capo dedicati alla presentazione su smartphone, senza modificare il desktop. */
+    body[data-page="index"] .home-intro-first-line { display:contents; }
+    body[data-page="index"] .home-intro-mobile-break { display:none; }
+    @media(max-width:600px) {
+      body[data-page="index"] .home-introduction-copy {
+        text-wrap:wrap;
+      }
+      body[data-page="index"] .home-intro-first-line {
+        display:block;
+        white-space:nowrap;
+        font-size:min(1em,3vw);
+        line-height:1.6;
+      }
+      body[data-page="index"] .home-intro-mobile-break {
+        display:inline;
+      }
+    }
   </style>
   <link rel="stylesheet" href="itaca-luoghi-maps.css?v=20261206-confini-uniformi" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
@@ -130,7 +148,7 @@
 <section class="landing-sections" aria-label="Esplora ITACA"><div class="landing-inner">
   <section class="home-introduction" aria-label="Presentazione della compagnia">
   <div class="home-introduction-inner">
-    <div class="home-introduction-copy"><h1>ITACA Associazione Teatrale</h1> <p>è una compagnia fondata a Torino nel 2005 e diretta da Marco Alotto.<br>I progetti artistici che porta avanti spaziano dal teatro classico al dramma contemporaneo,<br>in una continua ricerca sperimentale.</p></div>
+    <div class="home-introduction-copy"><div class="home-intro-first-line"><h1>ITACA Associazione Teatrale</h1> <p>è una compagnia fondata a Torino nel 2005 e</p></div> <p>diretta da Marco Alotto.<br>I progetti artistici che porta avanti<br class="home-intro-mobile-break"> spaziano dal teatro classico<br class="home-intro-mobile-break"> al dramma contemporaneo,<br>in una continua ricerca sperimentale.</p></div>
   </div>
 </section>
   <section class="landing-column landing-company" aria-labelledby="company-home-heading"><img src="assets/sagoma-itaca.png" class="decor-island" alt="" aria-hidden="true"/><h2 id="company-home-heading">La compagnia</h2><p class="landing-desc">Un teatro di ricerca che muove dai classici</p><div class="tile-grid three"><a class="tile red" href="spettacoli.html"><img src="assets/spettacoli.webp" alt="" loading="lazy" /><span class="tile-label">I nostri spettacoli</span><span class="tile-arrow" aria-hidden="true">→</span></a><a class="tile red" href="membri.html"><img src="assets/membri.webp" alt="" loading="lazy" /><span class="tile-label">I membri della compagnia</span><span class="tile-arrow" aria-hidden="true">→</span></a><a class="tile red" href="progetti.html"><img src="assets/progetti.webp" alt="" loading="lazy" /><span class="tile-label">Progetti e collaborazioni</span><span class="tile-arrow" aria-hidden="true">→</span></a></div><figure class="landing-quote landing-quote-company"><blockquote><span class="hamlet-line">Accordate</span><span class="hamlet-line">la parola al gesto</span><span class="hamlet-line">e il gesto alla parola.</span></blockquote><figcaption>William Shakespeare · <cite>Amleto</cite></figcaption></figure></section>
