@@ -79,6 +79,17 @@
       body[data-page="spettacoli"] .itaca-show-description{margin-top:13px;padding-top:10px}
       body[data-page="spettacoli"] .itaca-show-card .itaca-show-description{margin-top:15px}
     }
+  
+    /* Fedeltà cromatica delle schede su smartphone: stessi fondi della versione desktop. */
+    @media (max-width:900px), (orientation:landscape) and (max-width:1200px) and (max-height:600px) {
+      :root { color-scheme:only light; }
+      body[data-page="spettacoli"] .itaca-show-card {
+        background:#fff;
+      }
+      body[data-page="spettacoli"] .itaca-year-items li.itaca-archive-card {
+        background:linear-gradient(130deg,#fffefc 0%,#fffaf5 100%);
+      }
+    }
   </style>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
