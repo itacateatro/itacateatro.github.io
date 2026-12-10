@@ -15,6 +15,17 @@
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="styles.css?v=tendine-dirette-20261206" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <style>
+    /* Fedeltà cromatica delle schede su smartphone: stessi fondi della versione desktop. */
+    @media (max-width:900px), (orientation:landscape) and (max-width:1200px) and (max-height:600px) {
+      :root { color-scheme:only light; }
+      body[data-page="membri"] .member-card,
+      body[data-page="membri"] .team-card {
+        background:#fff;
+      }
+    }
+  </style>
 </head>
 <body data-page="membri">
 <a href="#contenuto" class="skip-link">Vai al contenuto</a>
