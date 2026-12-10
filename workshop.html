@@ -163,6 +163,20 @@ body[data-page="workshop"] .itaca-workshop-expanded{
   body[data-page="workshop"] .itaca-workshop-control{margin-top:22px}
 }
 
+  
+    /* Fedeltà cromatica delle schede su smartphone: stessi fondi della versione desktop. */
+    @media (max-width:900px), (orientation:landscape) and (max-width:1200px) and (max-height:600px) {
+      :root { color-scheme:only light; }
+      body[data-page="workshop"] .itaca-workshop-card,
+      body[data-page="workshop"] .itaca-workshop-art,
+      body[data-page="workshop"] .itaca-workshop-heading,
+      body[data-page="workshop"] .itaca-workshop-expanded {
+        background:#faf3e6;
+      }
+      body[data-page="workshop"] .itaca-workshop-history-list li {
+        background:#fff;
+      }
+    }
   </style>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
