@@ -78,11 +78,18 @@
       body[data-page="index"] .itaca-paint-heading h2 {
         font-size:clamp(40px,7vw,70px);
       }
+      /* Stessa dimensione del sottotitolo .landing-desc su tablet e telefono. */
+      body[data-page="index"] .itaca-paint-subtitle {
+        font-size:18px;
+      }
     }
     @media(max-width:600px) {
       body[data-page="index"] .itaca-paint-heading h2 {
         font-size:clamp(42px,9.5vw,60px);
         line-height:1.07;
+      }
+      body[data-page="index"] .itaca-paint-subtitle {
+        line-height:1.45;
       }
     }
   </style>
