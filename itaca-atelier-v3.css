@@ -100,8 +100,8 @@ body[data-page="luoghi"] .itaca-paint-places {
 .itaca-paint-card img{
   display:block;width:100%;height:calc(100% - 68px);flex:1 1 auto;
   min-height:0;object-fit:contain;object-position:center bottom;
-  mix-blend-mode:multiply;
-  opacity:.96;
+  mix-blend-mode:normal;
+  opacity:1;
 }
 .itaca-paint-card-label{
   display:block;margin-top:7px;
