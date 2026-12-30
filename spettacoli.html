@@ -288,6 +288,88 @@
       aspect-ratio:auto;object-fit:cover;object-position:center;
     }
 
+  
+    /* Schede affiancate: la locandina ha la stessa altezza della scheda
+       e la sua larghezza è calcolata da H × 210/297. */
+    @media(max-width:660px), (orientation:landscape) and (max-height:600px) and (min-width:661px) and (max-width:1099px){
+      body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-year-items li.itaca-archive-poster{
+        display:grid;grid-template-columns:var(--itaca-mobile-poster-width,42%) minmax(0,1fr);
+        grid-template-rows:auto;gap:0;align-items:stretch;align-self:start;
+        min-height:0;height:auto;padding:0;
+      }
+      body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card .itaca-show-figure,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure{
+        grid-column:1;grid-row:1;width:100%;height:auto;min-height:0;
+        aspect-ratio:210/297;align-self:start;
+      }
+      body[data-page="spettacoli"] .itaca-shows-current .itaca-show-info,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-info{
+        grid-column:2;grid-row:1;align-self:stretch;min-height:0;min-width:0;
+        padding:var(--itaca-mobile-padding,12px);height:auto;flex:none;
+      }
+      body[data-page="spettacoli"] .itaca-shows-current .itaca-show-info h3,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-card .itaca-work-title{
+        font-size:var(--itaca-mobile-title,20px);line-height:1.13;
+        overflow-wrap:anywhere;text-wrap:pretty;
+      }
+      body[data-page="spettacoli"] .itaca-shows-current .itaca-show-sub,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-card .itaca-work-by{
+        font-size:var(--itaca-mobile-author,14px);margin-top:7px;line-height:1.3;
+        overflow-wrap:anywhere;
+      }
+      body[data-page="spettacoli"] .itaca-shows-current .itaca-show-director,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-card .itaca-work-director{
+        font-size:var(--itaca-mobile-label,10px);padding-top:10px;overflow-wrap:anywhere;
+      }
+      body[data-page="spettacoli"] .itaca-show-pdf,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster .itaca-show-description summary{
+        font-size:var(--itaca-mobile-label,10px);letter-spacing:.025em;overflow-wrap:anywhere;
+      }
+      body[data-page="spettacoli"] .itaca-show-pdf,
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster .itaca-show-description{
+        margin-top:10px;min-height:32px;padding-top:8px;
+      }
+      html.itaca-mobile-measuring body[data-page="spettacoli"] .itaca-shows-current .itaca-show-info,
+      html.itaca-mobile-measuring body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-info{
+        align-self:start;min-height:0;height:auto;
+      }
+      html.itaca-mobile-ready body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card,
+      html.itaca-mobile-ready body[data-page="spettacoli"] .itaca-shows-archive .itaca-year-items li.itaca-archive-poster{
+        grid-template-rows:var(--itaca-mobile-card-height) auto;
+      }
+      html.itaca-mobile-ready body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card .itaca-show-figure,
+      html.itaca-mobile-ready body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure{
+        width:100%;height:100%;
+      }
+      /* Il pannello aperto è una nuova riga larga quanto la scheda, non
+         un'estensione in altezza del riquadro di copertina. */
+      body[data-page="spettacoli"] .itaca-archive-poster > .itaca-description-copy{
+        display:none;grid-column:1/-1;grid-row:2;padding:16px;
+        border-top:1px solid #e4d7c8;
+      }
+      body[data-page="spettacoli"] .itaca-archive-poster:has(details[open]) > .itaca-description-copy{
+        display:block;
+      }
+      /* Solo per larghezze eccezionalmente ridotte, dove non è possibile
+         affiancare un A4 a testo leggibile, si usa la disposizione verticale. */
+      html.itaca-mobile-stacked body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card,
+      html.itaca-mobile-stacked body[data-page="spettacoli"] .itaca-shows-archive .itaca-year-items li.itaca-archive-poster{
+        grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;
+      }
+      html.itaca-mobile-stacked body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card .itaca-show-figure,
+      html.itaca-mobile-stacked body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure{
+        grid-column:1;grid-row:1;width:100%;height:auto;
+      }
+      html.itaca-mobile-stacked body[data-page="spettacoli"] .itaca-shows-current .itaca-show-info,
+      html.itaca-mobile-stacked body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-info{
+        grid-column:1;grid-row:2;min-height:var(--itaca-mobile-stacked-info,0px);
+      }
+      html.itaca-mobile-stacked body[data-page="spettacoli"] .itaca-archive-poster > .itaca-description-copy{
+        grid-row:3;
+      }
+    }
+
   </style>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
@@ -339,27 +421,80 @@
 <script src="site.js?v=tendine-dirette-20261206" defer></script>
 
 <script>
-  /* Pareggia tutti i box chiusi alla scheda con il contenuto più alto.
-     Un'eventuale tendina aperta può espandersi senza imporre quella altezza agli altri box. */
+  /* Allinea i box chiusi e, sulle schede affiancate, dimensiona l'A4
+     a partire dall'altezza necessaria al testo. */
   (() => {
+    const root = document.documentElement;
     const archive = document.querySelector('.itaca-shows-archive');
     if (!archive) return;
-    const info = Array.from(archive.querySelectorAll('.itaca-archive-poster-info'));
-    if (!info.length) return;
+    const archiveInfo = Array.from(archive.querySelectorAll('.itaca-archive-poster-info'));
+    const cards = Array.from(document.querySelectorAll('.itaca-shows-current .itaca-show-card,.itaca-shows-archive .itaca-archive-poster'));
+    const info = cards.map(card => card.querySelector('.itaca-show-info,.itaca-archive-poster-info'));
+    const panels = Array.from(archive.querySelectorAll('details.itaca-show-description')).map((details,i) => {
+      const copy=details.querySelector('.itaca-description-copy'), summary=details.querySelector('summary');
+      if(!copy || !summary) return null;
+      copy.id = 'itaca-spettacolo-pannello-'+(i+1);
+      summary.setAttribute('aria-controls',copy.id);
+      return {details,copy,card:details.closest('.itaca-archive-poster')};
+    }).filter(Boolean);
+    const sideBySide = matchMedia('(max-width:660px), (orientation:landscape) and (max-height:600px) and (min-width:661px) and (max-width:1099px)');
+    const set = (key,value) => root.style.setProperty('--itaca-mobile-'+key,value+'px');
     let frame = 0;
     function fitCards() {
-      archive.classList.add('itaca-measuring-archive');
-      const height = Math.ceil(Math.max(...info.map(el => el.getBoundingClientRect().height)));
-      archive.classList.remove('itaca-measuring-archive');
-      if (height > 0) archive.style.setProperty('--itaca-archive-info-height', height + 'px');
+      root.classList.remove('itaca-mobile-ready','itaca-mobile-stacked','itaca-mobile-measuring');
+      if(!sideBySide.matches){
+        panels.forEach(({details,copy})=>{if(copy.parentElement!==details)details.append(copy)});
+        archive.classList.add('itaca-measuring-archive');
+        const height = Math.ceil(Math.max(...archiveInfo.map(el=>el.getBoundingClientRect().height)));
+        archive.classList.remove('itaca-measuring-archive');
+        if(height>0)archive.style.setProperty('--itaca-archive-info-height',height+'px');
+        return;
+      }
+      panels.forEach(({card,copy})=>{if(card && copy.parentElement!==card)card.append(copy)});
+      root.classList.add('itaca-mobile-measuring');
+      const width = Math.min(...cards.map(card=>card.clientWidth));
+      if(width<=0){root.classList.remove('itaca-mobile-measuring');return;}
+      let selected = false;
+      const baseTitle = Math.min(23,Math.max(17,0.058*width));
+      const baseAuthor = Math.min(15,Math.max(12,0.04*width));
+      const baseLabel = Math.min(11,Math.max(9.5,0.029*width));
+      const basePadding = Math.min(14,Math.max(9,0.035*width));
+      /* Tutte le schede ricevono la stessa altezza. Verifica prima che tutti
+         i testi stiano nel lato destro; solo se necessario compatta la tipografia. */
+      for(const scale of [1,.93,.86,.80]){
+        set('title',Math.max(15,baseTitle*scale));
+        set('author',Math.max(11,baseAuthor*scale));
+        set('label',Math.max(9,baseLabel*scale));
+        set('padding',Math.max(8,basePadding*scale));
+        for(let height=Math.ceil(width*.57);height<=Math.floor(width*.87);height+=3){
+          set('poster-width',height*210/297);
+          const necessary=Math.max(...info.map(el=>el.getBoundingClientRect().height));
+          if(necessary<=height-.5){
+            set('card-height',height);
+            selected=true;
+            break;
+          }
+        }
+        if(selected)break;
+      }
+      root.classList.remove('itaca-mobile-measuring');
+      if(selected)root.classList.add('itaca-mobile-ready');
+      else{
+        root.classList.add('itaca-mobile-stacked');
+        set('title',baseTitle);set('author',baseAuthor);set('label',baseLabel);set('padding',basePadding);
+        set('stacked-info',0);
+        const height=Math.ceil(Math.max(...info.map(el=>el.getBoundingClientRect().height)));
+        set('stacked-info',height);
+      }
     }
-    function scheduleFit() {
+    function scheduleFit(){
       cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(fitCards);
+      frame=requestAnimationFrame(fitCards);
     }
     scheduleFit();
-    window.addEventListener('resize', scheduleFit, {passive:true});
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleFit);
+    window.addEventListener('resize',scheduleFit,{passive:true});
+    sideBySide.addEventListener('change',scheduleFit);
+    if(document.fonts && document.fonts.ready)document.fonts.ready.then(scheduleFit);
   })();
 </script>
 </body></html>
