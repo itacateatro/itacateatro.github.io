@@ -102,7 +102,7 @@
       flex-direction:column;background:#fff;
     }
     body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card .itaca-show-figure{
-      width:100%;height:auto;min-height:0;aspect-ratio:1191/1685;
+      width:100%;height:auto;min-height:0;aspect-ratio:210/297;
       background:#f0e9df;display:flex;align-items:center;justify-content:center;
       border-bottom:1px solid #e9ded4;flex:none;
     }
@@ -201,7 +201,7 @@
       padding:0;gap:0;min-height:0;
     }
     body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure{
-      min-width:0;width:100%;height:auto;min-height:0;aspect-ratio:1191/1685;
+      min-width:0;width:100%;height:auto;min-height:0;aspect-ratio:210/297;
       background:#f0e9df;border:0;border-bottom:1px solid #e9ded4;
       display:flex;align-items:center;justify-content:center;flex:none;align-self:stretch;
     }
@@ -251,7 +251,7 @@
       min-height:var(--itaca-archive-info-height,220px);
     }
     body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure img{
-      aspect-ratio:1191/1685;
+      aspect-ratio:210/297;
     }
     body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster .itaca-show-description{
       min-height:40px;padding-bottom:3px;
@@ -267,7 +267,7 @@
     }
     @media(max-width:660px), (orientation:landscape) and (max-height:600px) and (min-width:661px) and (max-width:1099px){
       body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure{
-        aspect-ratio:1191/1685;
+        aspect-ratio:210/297;
       }
       body[data-page="spettacoli"] .itaca-shows-archive.itaca-measuring-archive .itaca-archive-poster-info{
         flex:1 1 0;align-self:flex-start;
@@ -275,22 +275,17 @@
     }
 
 
-    /* Locandine a filo del riquadro: nessuna fascia residua, nessuna deformazione. */
+    /* Formato A4 verticale in ogni modalità: larghezza 210, altezza 297. */
     body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card .itaca-show-figure,
     body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure{
-      position:relative;overflow:hidden;padding:0;aspect-ratio:1191/1685;
+      position:relative;overflow:hidden;padding:0;border:0;
+      aspect-ratio:210/297;height:auto;min-height:0;max-height:none;
+      flex:none;align-self:flex-start;
     }
     body[data-page="spettacoli"] .itaca-shows-current .itaca-show-figure img,
     body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure img{
       position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;
       aspect-ratio:auto;object-fit:cover;object-position:center;
-    }
-    /* Con le schede aperte su telefono la locandina conserva il suo formato,
-       anziché allungarsi insieme alla descrizione. */
-    @media(max-width:660px), (orientation:landscape) and (max-height:600px) and (min-width:661px) and (max-width:1099px){
-      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster:has(details[open]) .itaca-archive-poster-figure{
-        align-self:flex-start;
-      }
     }
 
   </style>
