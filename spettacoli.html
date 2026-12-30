@@ -274,6 +274,25 @@
       }
     }
 
+
+    /* Locandine a filo del riquadro: nessuna fascia residua, nessuna deformazione. */
+    body[data-page="spettacoli"] .itaca-shows-current .itaca-show-card .itaca-show-figure,
+    body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure{
+      position:relative;overflow:hidden;padding:0;aspect-ratio:1191/1685;
+    }
+    body[data-page="spettacoli"] .itaca-shows-current .itaca-show-figure img,
+    body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster-figure img{
+      position:absolute;inset:0;display:block;width:100%;height:100%;max-height:none;
+      aspect-ratio:auto;object-fit:cover;object-position:center;
+    }
+    /* Con le schede aperte su telefono la locandina conserva il suo formato,
+       anziché allungarsi insieme alla descrizione. */
+    @media(max-width:660px), (orientation:landscape) and (max-height:600px) and (min-width:661px) and (max-width:1099px){
+      body[data-page="spettacoli"] .itaca-shows-archive .itaca-archive-poster:has(details[open]) .itaca-archive-poster-figure{
+        align-self:flex-start;
+      }
+    }
+
   </style>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
