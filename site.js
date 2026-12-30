@@ -54,15 +54,31 @@ document.addEventListener('DOMContentLoaded', () => {
       submenuButtons.forEach(toggle => setSubmenu(toggle, false));
     }
   });
-  // hero-gallery-interval: advance one production photograph every three seconds.
+  // hero-gallery-interval: advance production photographs every three seconds.
   const heroSlides=[...document.querySelectorAll('.hero-home .hero-slide')];
+  const heroPortrait=window.matchMedia('(max-width:600px) and (orientation:portrait)');
+  const visibleSlides=()=>heroSlides.filter(slide =>
+    !slide.dataset.heroLayout || slide.dataset.heroLayout===(heroPortrait.matches?'portrait':'wide'));
+  let current=heroSlides.find(slide=>slide.classList.contains('is-active'));
+  function syncHero(){
+    const slides=visibleSlides();
+    if(!slides.length)return;
+    if(!slides.includes(current)){
+      current=slides.find(slide=>slide.dataset.heroLayout)||slides[0];
+    }
+    heroSlides.forEach(slide=>slide.classList.toggle('is-active',slide===current));
+  }
+  if(heroSlides.length){
+    syncHero();
+    heroPortrait.addEventListener('change',syncHero);
+  }
   if(heroSlides.length>1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    let current=0;
     window.setInterval(()=>{
       if(document.hidden)return;
-      heroSlides[current].classList.remove('is-active');
-      current=(current+1)%heroSlides.length;
-      heroSlides[current].classList.add('is-active');
+      const slides=visibleSlides();
+      if(slides.length<2)return;
+      current=slides[(slides.indexOf(current)+1)%slides.length];
+      syncHero();
     },3000);
   }
 
